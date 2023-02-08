@@ -8,13 +8,13 @@ Construtor
 
 O construtor da classe PrimoClass inicializa os valores padrão para o limite inferior (0.0) e o limite superior (10^9).
 
-c#
-
+```c#
 public PrimoClass()
 {
     LimiteInferior = 0.0;
     LimiteSuperior = Math.Pow(10, 9);
 }
+```
 
 Métodos
 
